@@ -81,3 +81,8 @@ API
 Profile
 
 /profile : แก้ไขชื่อ อีเมล เบอร์/ที่อยู่ อัปโหลด avatar, เปลี่ยนรหัสผ่าน, ลบบัญชี
+
+# Admin account for dev
+ADMIN_NAME="Admin"
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=password
